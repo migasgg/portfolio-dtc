@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Miguel Albert · AI Video Editor for DTC Brands</title>
-<meta name="description" content="AI video editor for DTC brands. UGC, talking-head, 3D and claymation ads that sell, built for hook rate and retention.">
+<title>Miguel Albert · AI Video Editor &amp; Creator for DTC Brands</title>
+<meta name="description" content="AI video editor and creator for DTC brands. 3D, claymation, AI UGC and podcast ads, edited for retention.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c0f1a'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff5a36'/%3E%3C/svg%3E">
 <link rel="canonical" href="https://portfolio-dtc.vercel.app/">
 <link rel="alternate" hreflang="en" href="https://portfolio-dtc.vercel.app/">
 <link rel="alternate" hreflang="pt-BR" href="https://portfolio-dtc.vercel.app/?lang=pt">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Miguel Albert · AI Video Editor for DTC Brands">
-<meta property="og:description" content="AI video ads that sell: UGC, talking-head, 3D and claymation. Watch the reel, then send a brief.">
+<meta property="og:title" content="Miguel Albert · AI Video Editor &amp; Creator for DTC Brands">
+<meta property="og:description" content="AI video ads for DTC brands, edited for retention. Watch the hook reel, then send a brief.">
 <meta property="og:url" content="https://portfolio-dtc.vercel.app/">
-<meta property="og:image" content="https://portfolio-dtc.vercel.app/media/fragrance.jpg">
+<meta property="og:image" content="https://portfolio-dtc.vercel.app/media/02_Claymation_Skincare_Lumivee.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Miguel Albert · AI Video Editor for DTC Brands">
-<meta name="twitter:image" content="https://portfolio-dtc.vercel.app/media/fragrance.jpg">
+<meta name="twitter:title" content="Miguel Albert · AI Video Editor &amp; Creator for DTC Brands">
+<meta name="twitter:image" content="https://portfolio-dtc.vercel.app/media/02_Claymation_Skincare_Lumivee.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -38,7 +38,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--signal);outline-offset:3px;border-radius:4px}
 .wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
@@ -58,83 +58,120 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:1.02;text-wrap:balance}
 .tl nav a:last-of-type{border-right:1px solid var(--line)}
 .head{position:absolute;top:0;bottom:0;left:0;width:2px;background:var(--signal);pointer-events:none}
 .head::before{content:"";position:absolute;top:-1px;left:-5px;border:6px solid transparent;border-top-color:var(--signal)}
-@media (max-width:560px){.tl .mark span{display:none}.tl nav a{font-size:10px;letter-spacing:.04em}}
+@media (max-width:560px){.tl .mark span{display:none}.tl nav{grid-template-columns:repeat(4,1fr)}.tl nav a{font-size:10px;letter-spacing:.03em}.tl nav a:first-of-type{display:none}}
+.tl .tools{display:flex;align-items:center;gap:12px}
+.cvlink{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+.cvlink:hover{color:var(--paper)}
+.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.seg button{font:inherit;font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:5px 10px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.seg button:hover{color:var(--paper)}
+.seg button[aria-pressed="true"]{background:var(--signal);color:#fff}
+@media (max-width:700px){.cvlink{display:none}}
+@media (max-width:560px){.tl .wrap{gap:8px}.seg button{padding:5px 7px}}
 
 /* hero */
-.hero{padding:112px 0 72px;background-image:repeating-linear-gradient(90deg,transparent 0 79px,rgba(154,163,199,.07) 79px 80px)}
+.hero{padding:112px 0 64px;background-image:repeating-linear-gradient(90deg,transparent 0 79px,rgba(154,163,199,.07) 79px 80px)}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
-.hero h1{font-size:clamp(44px,7.4vw,96px);font-weight:800;letter-spacing:-.02em}
+.hero h1{font-size:clamp(42px,7vw,92px);font-weight:800;letter-spacing:-.02em}
 .hero h1 em{font-style:normal;color:var(--signal)}
+.hero .kicker{color:var(--paper);font-size:13px;margin:0 0 18px}
 .hero p.lede{max-width:34em;color:#d5daf2;font-size:19px;margin:24px 0 0}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid var(--paper);transition:transform .15s}
 .btn:hover{transform:translateY(-2px)}
 .btn.main{background:var(--signal);border-color:var(--signal);color:#fff}
-.facts{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:36px;padding:0;list-style:none}
-.facts li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--signal);margin-right:10px;vertical-align:2px}
-.facts li{font-family:var(--mono);font-size:12px;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
-.facts b{color:var(--paper);font-weight:500}
 .phone{position:relative;justify-self:center;width:min(300px,78vw);aspect-ratio:9/16;border-radius:30px;overflow:hidden;border:1.5px solid var(--line);background:var(--panel);box-shadow:0 30px 80px rgba(0,0,0,.5);transform:rotate(2deg)}
 .phone video{width:100%;height:100%;object-fit:cover;display:block}
 .tc{position:absolute;left:14px;top:14px;display:flex;align-items:center;gap:8px;padding:5px 10px;border-radius:6px;background:rgba(12,15,26,.78);font-family:var(--mono);font-size:12px;letter-spacing:.06em}
 .tc i{width:8px;height:8px;border-radius:50%;background:var(--signal)}
-@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.phone{transform:none}.hero{padding-top:96px}.hero .wrap{display:flex;flex-direction:column;align-items:stretch;gap:0}.hero .wrap>div:first-child{display:contents}.hero .phone{order:1;margin-top:28px;align-self:center;width:min(260px,70vw)}.hero .cta{order:2}.hero .facts{order:3}}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.phone{transform:none}.hero{padding-top:92px}.hero .wrap{display:flex;flex-direction:column;align-items:stretch;gap:0}.hero .wrap>div:first-child{display:contents}.hero .phone{order:1;margin-top:28px;align-self:center;width:min(260px,70vw)}.hero .cta{order:2}}
+
+/* proof bar */
+.proof{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}
+.proof ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(3,1fr)}
+.proof li{padding:22px 20px;border-left:1px solid var(--line);font-family:var(--display);font-weight:800;font-size:clamp(18px,2vw,22px);line-height:1.2;display:flex;gap:12px;align-items:baseline}
+.proof li:first-child{border-left:0}
+.proof li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--signal);transform:translateY(-2px)}
+@media (max-width:760px){.proof ul{grid-template-columns:1fr}.proof li{border-left:0;border-top:1px solid var(--line);padding:16px 20px}.proof li:first-child{border-top:0}}
 
 /* sections */
 section{padding:84px 0;border-top:1px solid var(--line)}
-.sec-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 32px;margin-bottom:40px}
+.proof + section{border-top:0}
+.sec-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 32px;margin-bottom:28px}
 .sec-h h2{font-size:clamp(34px,5vw,60px);font-weight:800;letter-spacing:-.015em}
 .sec-h p{max-width:30em;color:var(--muted);margin:0}
+@media (max-width:560px){section{padding:64px 0}}
 
-/* reel */
-.reel-wrap{position:relative}
-.reel{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 24px;margin:0 -20px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
-.reel:focus-visible{outline-offset:-2px}
-.card{flex:0 0 min(300px,80vw);min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;gap:14px}
-.vid{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;border:1.5px solid var(--line);background:var(--panel)}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}
+.filters button{font:inherit;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:9px 14px;min-height:40px;border-radius:999px;border:1.5px solid var(--line);background:var(--panel);color:var(--paper);cursor:pointer}
+.filters button:hover{border-color:var(--paper)}
+.filters button[aria-pressed="true"]{background:var(--signal);border-color:var(--signal);color:#fff}
+.filters .ct{opacity:.7;margin-left:6px}
+
+/* cards: carousel on phones, grid from 760px */
+.reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 20px;padding:4px 20px 20px;margin:0 -20px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.card{flex:0 0 min(290px,78vw);min-width:0;scroll-snap-align:start;display:flex;flex-direction:column;gap:10px}
+.card.wide{flex-basis:min(560px,90vw)}
+@media (min-width:760px){
+  .reel{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:36px 24px;overflow:visible;padding:0;margin:0}
+  .card.wide{grid-column:span 2}
+}
+@media (min-width:1100px){.reel{grid-template-columns:repeat(auto-fill,minmax(196px,1fr))}.card h3{font-size:21px}}
+.vid{position:relative;aspect-ratio:9/16;border-radius:24px;overflow:hidden;border:1.5px solid var(--line);background:var(--panel)}
+.card.wide .vid{aspect-ratio:16/9}
 .vid video{width:100%;height:100%;object-fit:cover;display:block}
 .pill{position:absolute;left:12px;top:12px;padding:4px 10px;border-radius:999px;background:var(--signal);color:#fff;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase}
 .snd{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(12,15,26,.82);color:var(--paper);cursor:pointer;display:grid;place-items:center}
 .snd svg{width:20px;height:20px}
+.snd .on{display:none}
+.snd[aria-pressed="true"] .on{display:block}
+.snd[aria-pressed="true"] .off{display:none}
 .full{position:absolute;left:12px;bottom:12px;height:44px;padding:0 14px;border-radius:999px;border:0;background:rgba(12,15,26,.82);color:var(--paper);cursor:pointer;display:flex;align-items:center;gap:6px;font-family:var(--mono);font-size:12px;letter-spacing:.04em}
 .full svg{width:14px;height:14px}
+.card .lbl{color:var(--signal);font-size:11.5px;margin-top:4px}
+.card h3{font-size:23px;font-weight:800;letter-spacing:-.01em}
+.card p{margin:0;color:#c9cfea;font-size:15px;line-height:1.5}
+.card .spec{font-size:10.5px;color:var(--muted)}
+.ctrl{display:flex;gap:10px;margin-top:4px}
+.ctrl button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--panel);color:var(--paper);font-size:20px;cursor:pointer}
+@media (min-width:760px){.ctrl{display:none}}
+.empty{color:var(--muted)}
+
+/* full player */
 #player{padding:0;border:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100dvh;margin:0}
 #player::backdrop{background:rgba(6,8,15,.92)}
 #player .box{position:relative;height:100%;display:grid;place-items:center;padding:60px 16px 16px}
 #player video{height:min(84dvh,calc((100vw - 32px)*16/9));aspect-ratio:9/16;max-width:100%;border-radius:18px;background:#000;display:block}
+#player.wide video{height:auto;width:min(1100px,calc(100vw - 32px),calc(84dvh*16/9));aspect-ratio:16/9}
 #player .x{position:absolute;top:10px;right:12px;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--panel);color:var(--paper);font-size:22px;line-height:1;cursor:pointer}
-.snd .on{display:none}
-.snd[aria-pressed="true"] .on{display:block}
-.snd[aria-pressed="true"] .off{display:none}
-.card h3{font-size:24px;font-weight:800;letter-spacing:-.01em}
-.card .prod{margin-top:-6px}
-.card p{margin:0;color:#c9cfea;font-size:15px;line-height:1.55}
-.ctrl{display:flex;gap:10px;margin-top:8px}
-.ctrl button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--panel);color:var(--paper);font-size:20px;cursor:pointer}
-.ctrl button:hover{border-color:var(--paper)}
 
-/* method */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1.5px solid var(--line);border-radius:22px;overflow:hidden}
-.step{padding:28px 24px 32px;border-left:1px solid var(--line);background:var(--panel)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border:1.5px solid var(--line);border-radius:22px;overflow:hidden}
+.step{padding:26px 22px 30px;border-left:1px solid var(--line);background:var(--panel)}
 .step:first-child{border-left:0}
-.step h3{font-size:34px;font-weight:800;margin:10px 0 12px}
+.step h3{font-size:24px;font-weight:800;margin:10px 0 12px}
 .step p{margin:0;color:#c9cfea;font-size:15.5px}
-@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}.step:nth-child(3){border-left:0}.step:nth-child(n+3){border-top:1px solid var(--line)}}
-@media (max-width:520px){.steps{grid-template-columns:1fr}.step{border-left:0;border-top:1px solid var(--line)}.step:first-child{border-top:0}}
-
-.steps.six{grid-template-columns:repeat(3,1fr)}
-.steps.six .step:nth-child(4){border-left:0}
-.steps.six .step:nth-child(n+4){border-top:1px solid var(--line)}
-.steps.six .step h3{font-size:26px}
-@media (max-width:900px){.steps.six{grid-template-columns:1fr 1fr}.steps.six .step:nth-child(n){border-left:1px solid var(--line);border-top:1px solid var(--line)}.steps.six .step:nth-child(odd){border-left:0}.steps.six .step:nth-child(-n+2){border-top:0}}
-@media (max-width:520px){.steps.six{grid-template-columns:1fr}.steps.six .step{border-left:0!important}.steps.six .step:nth-child(n+2){border-top:1px solid var(--line)}.steps.six .step:first-child{border-top:0}}
+.steps.five{grid-template-columns:repeat(5,1fr)}
+.steps.five .step h3{font-size:22px}
+@media (max-width:1000px){.steps.five{grid-template-columns:1fr}.steps.five .step{border-left:0;border-top:1px solid var(--line)}.steps.five .step:first-child{border-top:0}}
+@media (max-width:900px){.steps.num{grid-template-columns:1fr 1fr}.steps.num .step:nth-child(3){border-left:0}.steps.num .step:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:520px){.steps.num{grid-template-columns:1fr}.steps.num .step{border-left:0;border-top:1px solid var(--line)}.steps.num .step:first-child{border-top:0}}
 .sub{margin:56px 0 20px;font-size:clamp(24px,3vw,34px);font-weight:800}
-.bd{margin:2px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13.5px;line-height:1.45;color:#c9cfea}
-.bd dt{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--signal);padding-top:2px}
-.bd dd{margin:0}
-/* stack */
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0;padding:0;list-style:none}
+.svc li{background:var(--panel);border:1.5px solid var(--line);border-radius:22px;padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px}
+.svc .n{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--signal)}
+.svc h3{font-size:21px;font-weight:800;letter-spacing:-.01em}
+.svc p{margin:0;color:#c9cfea;font-size:15px;line-height:1.5}
+.svc-note{margin:20px 0 0;color:var(--muted);font-size:15px;max-width:44em}
+@media (max-width:1000px){.svc{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.svc{grid-template-columns:1fr}}
+
+/* tools */
 .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.col h3{font-size:22px;font-weight:800;margin-bottom:14px}
+.col h3{font-size:20px;font-weight:800;margin-bottom:14px}
 .tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
 .tags li{padding:7px 13px;border:1.5px solid var(--line);border-radius:999px;font-size:15px;background:var(--panel)}
 @media (max-width:860px){.cols{grid-template-columns:1fr}}
@@ -145,53 +182,14 @@ section{padding:84px 0;border-top:1px solid var(--line)}
 .about .me.gone{display:none}
 .about p{margin:0 0 14px;max-width:38em;color:#d5daf2}
 .about.nophoto{grid-template-columns:1fr}
-.close{text-align:left}
+@media (max-width:560px){.about{grid-template-columns:1fr}}
 .close h2{font-size:clamp(40px,7vw,92px);font-weight:800;letter-spacing:-.02em;margin-bottom:20px}
 .close h2 em{font-style:normal;color:var(--signal)}
-.close p{max-width:30em;color:#d5daf2;margin:0 0 28px}
+.close p{max-width:30em;color:#d5daf2;margin:0}
+.close .avail{margin-top:22px;color:var(--muted)}
+.btn.sm{padding:12px 18px;font-weight:500;border-color:var(--line);background:var(--panel)}
 footer{padding:28px 0 40px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-@media (max-width:560px){.about{grid-template-columns:1fr}}
-
-/* services */
-.svc{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin:0;padding:0;list-style:none}
-.svc li{grid-column:span 2}
-
-.svc li{background:var(--panel);border:1.5px solid var(--line);border-radius:22px;padding:24px 22px 26px;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,transform .2s}
-.svc li:hover{border-color:var(--signal);transform:translateY(-3px)}
-.svc .n{font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--signal)}
-.svc h3{font-size:22px;font-weight:800;letter-spacing:-.01em}
-.svc p{margin:0;color:#c9cfea;font-size:15px;line-height:1.55;flex:1}
-.svc .bar{display:block;width:34px;height:2px;background:var(--signal);border-radius:2px}
-.svc-note{margin:22px 0 0;color:var(--muted);font-size:15px;max-width:44em}
-@media (max-width:1000px){.svc{grid-template-columns:1fr 1fr}.svc li,.svc li:nth-child(n+4){grid-column:span 1}}
-@media (max-width:560px){.svc{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.svc li{transition:none}.svc li:hover{transform:none}}
-/* language switch + CV link in the timeline bar */
-.tl .tools{display:flex;align-items:center;gap:12px}
-.cvlink{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
-.cvlink:hover{color:var(--paper)}
-.seg{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
-.seg button{font:inherit;font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:5px 10px;border:0;background:transparent;color:var(--muted);cursor:pointer}
-.seg button:hover{color:var(--paper)}
-.seg button[aria-pressed="true"]{background:var(--signal);color:#fff}
-@media (max-width:700px){.cvlink{display:none}}
-@media (max-width:560px){.tl .wrap{gap:10px}.seg button{padding:5px 7px}}
-/* stack groups */
-.col h3.mt{margin-top:28px}
-.grp{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
-.col h3 + .grp{margin-top:0}
-/* how we'd work */
-.wwh{font-size:24px;font-weight:800;margin:4px 0 14px}
-.ww{list-style:none;padding:0;margin:0 0 32px;display:grid;grid-template-columns:repeat(5,1fr);border:1.5px solid var(--line);border-radius:18px;overflow:hidden}
-.ww li{padding:16px 16px 18px;background:var(--panel);border-left:1px solid var(--line);display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.4}
-.ww li:first-child{border-left:0}
-/* metric chips + numbers block */
-.steps .step:has(.kpi){display:flex;flex-direction:column}
-.steps .step:has(.kpi) p{margin-bottom:16px}
-.step .kpi{display:inline-block;margin-top:auto;align-self:flex-start;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--signal);font-size:11px}
-.steps.num .step h3{font-size:24px}
-@media (max-width:900px){.ww{grid-template-columns:1fr}.ww li{border-left:0;border-top:1px solid var(--line);flex-direction:row;align-items:baseline;gap:14px}.ww li:first-child{border-top:0}}
 </style>
 </head>
 <body>
@@ -202,9 +200,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <nav aria-label="Sections" data-i18n-aria="nav.aria">
       <a href="#hook" data-i18n="nav.hook">Hook</a>
       <a href="#work" data-i18n="nav.work">Work</a>
-      <a href="#method" data-i18n="nav.method">Method</a>
-      <a href="#stack" data-i18n="nav.stack">Stack</a>
-      <a href="#close" data-i18n="nav.close">Close</a>
+      <a href="#method" data-i18n="nav.method">Process</a>
+      <a href="#stack" data-i18n="nav.stack">Tools</a>
+      <a href="#close" data-i18n="nav.close">Contact</a>
       <div class="head" id="head" aria-hidden="true"></div>
     </nav>
     <div class="tools">
@@ -221,105 +219,41 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <div id="hook" class="hero">
   <div class="wrap">
     <div>
-      <p class="mono" data-i18n="hero.kicker">AI video editor for DTC brands</p>
+      <p class="mono kicker" data-i18n="hero.kicker">AI Video Editor &amp; Creator for DTC Brands</p>
       <h1 data-i18n="hero.h1">The first three seconds decide the ad. <em>Mine stop the scroll.</em></h1>
-      <p class="lede" data-i18n="hero.lede">I'm Miguel Albert. I create and edit AI video ads that sell for DTC brands: UGC, talking-head, 3D, claymation and more. 3 years editing video, 2 of them in direct response.</p>
+      <p class="lede" data-i18n="hero.lede">I'm Miguel Albert. Your strategist sends the brief. I build the scenes with AI and edit the ad to sell: a scene for every line, cut for retention.</p>
       <div class="cta">
-        <a class="btn main" href="#work" data-i18n="hero.cta1">Watch the reel</a>
-        <a class="btn" href="https://www.linkedin.com/in/miguel-albert/" target="_blank" rel="noopener" data-i18n="cta.linkedin">Message me on LinkedIn</a>
+        <a class="btn main" href="#work" data-i18n="hero.cta1">Watch the work</a>
+        <a class="btn" href="#close" data-i18n="hero.cta2">Send a brief</a>
       </div>
-      <ul class="facts">
-        <li data-i18n="fact.1">Ads &amp; VSLs that sold multiple 7 figures</li>
-        <li data-i18n="fact.2">One of the most-cloned ads in its market this year</li>
-        <li data-i18n="fact.3">On time, every time</li>
-      </ul>
     </div>
-    <div class="phone" aria-label="Preview of a claymation ad" data-i18n-aria="hero.phone">
-      <video id="heroVid" src="media/fragrance.mp4" poster="media/fragrance.jpg" muted loop playsinline autoplay preload="metadata"></video>
-      <div class="tc"><i></i><span id="tc">00:00:00</span></div>
+    <div class="phone" aria-label="Hook reel: the first seconds of each ad" data-i18n-aria="hero.phone">
+      <video id="heroVid" data-snd src="media/00_HookReel_AllFormats.mp4" poster="media/00_HookReel_AllFormats.jpg" muted loop playsinline autoplay preload="metadata"></video>
+      <div class="tc"><i></i><span data-i18n="hero.tc">Hook reel</span>&nbsp;<span id="tc">00:00</span></div>
+      <button class="snd" type="button" aria-label="Toggle sound" aria-pressed="false"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 5 6m0-6-5 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
     </div>
   </div>
+</div>
+
+<div class="proof">
+  <ul class="wrap">
+    <li data-i18n="fact.1">Ads &amp; VSLs that sold multiple 7 figures</li>
+    <li data-i18n="fact.2">One of the most-cloned ads in its market this year</li>
+    <li data-i18n="fact.3">On time, every time</li>
+  </ul>
 </div>
 
 <section id="work">
   <div class="wrap">
     <div class="sec-h">
-      <h2 data-i18n="work.h2">The body of the ad</h2>
-      <p data-i18n="work.p">Five edits for fictional concept brands, modeled on ads that sold. Each card plays a short cut. Tap “Full ad” to watch the whole thing, or the speaker for sound.</p>
+      <h2 data-i18n="work.h2">AI ad formats</h2>
+      <p data-i18n="work.p">Concept ads I made for fictional brands, modeled on ads that sold. Each card plays a short cut. Tap “Full ad” to watch the whole ad.</p>
     </div>
-    <div class="reel-wrap">
-      <div class="reel" id="reel" tabindex="0" aria-label="Portfolio videos, scroll sideways" data-i18n-aria="work.reel">
-
-        <article class="card">
-          <div class="vid">
-            <video data-reel src="media/teeth-cut.mp4" data-full="media/teeth.mp4" poster="media/teeth.jpg" muted loop playsinline preload="metadata"></video>
-            <button class="full" type="button"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span data-i18n="full">Full ad</span>&nbsp;· 1:07</button>
-            <span class="pill" data-i18n="pill.3d">3D animated ad</span>
-            <button class="snd" aria-label="Toggle sound" aria-pressed="false"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 5 6m0-6-5 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
-          </div>
-          <h3>Why your teeth stay yellow</h3>
-          <span class="mono prod" data-i18n="teeth.prod">Oral care · Brightmoor</span>
-          <p data-i18n="teeth.p">Story-driven animation. A curiosity hook, one scene per beat, burned-in captions and a product reveal at the turn.</p>
-          <dl class="bd"><dt data-i18n="lbl.hook">Hook</dt><dd data-i18n="teeth.hook">A curiosity question about yellow teeth.</dd><dt data-i18n="lbl.made">Made with</dt><dd data-i18n="teeth.made">Nano Banana frames, Muse, VoiceStudio narration, CapCut</dd><dt data-i18n="lbl.did">What I did</dt><dd data-i18n="did">Script modeled on an ad that sold, prompts and scene direction, every clip checked, edit, captions and sound. AI generated the visuals and voices.</dd></dl>
-        </article>
-
-        <article class="card">
-          <div class="vid">
-            <video data-reel src="media/fragrance-cut.mp4" data-full="media/fragrance.mp4" poster="media/fragrance.jpg" muted loop playsinline preload="metadata"></video>
-            <button class="full" type="button"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span data-i18n="full">Full ad</span>&nbsp;· 0:47</button>
-            <span class="pill" data-i18n="pill.clay">Claymation ad</span>
-            <button class="snd" aria-label="Toggle sound" aria-pressed="false"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 5 6m0-6-5 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
-          </div>
-          <h3>The $180 jar vs the $29 serum</h3>
-          <span class="mono prod">Skincare · Lumivee</span>
-          <p data-i18n="frag.p">Claymation characters argue the comparison. Big keyword captions, fast scene changes, and a close on proof and guarantee.</p>
-          <dl class="bd"><dt data-i18n="lbl.hook">Hook</dt><dd data-i18n="frag.hook">A price fight: $180 vs $29.</dd><dt data-i18n="lbl.made">Made with</dt><dd>Flow (Omni Flash), CapCut</dd><dt data-i18n="lbl.did">What I did</dt><dd data-i18n="did">Script modeled on an ad that sold, prompts and scene direction, every clip checked, edit, captions and sound. AI generated the visuals and voices.</dd></dl>
-        </article>
-
-        <article class="card">
-          <div class="vid">
-            <video data-reel src="media/sleeping-cut.mp4" data-full="media/sleeping.mp4" poster="media/sleeping.jpg" muted loop playsinline preload="metadata"></video>
-            <button class="full" type="button"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span data-i18n="full">Full ad</span>&nbsp;· 0:33</button>
-            <span class="pill">UGC</span>
-            <button class="snd" aria-label="Toggle sound" aria-pressed="false"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 5 6m0-6-5 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
-          </div>
-          <h3>The night I finally slept</h3>
-          <span class="mono prod" data-i18n="sleep.prod">Sleep · Hush</span>
-          <p data-i18n="sleep.p">A testimonial that opens on the result, walks back through the problem, then lands on the product with calm pacing and a soft call to action.</p>
-          <dl class="bd"><dt data-i18n="lbl.hook">Hook</dt><dd data-i18n="sleep.hook">Opens on the result, then walks back through the problem.</dd><dt data-i18n="lbl.made">Made with</dt><dd data-i18n="sleep.made">Flow, VoiceStudio voice, CapCut</dd><dt data-i18n="lbl.did">What I did</dt><dd data-i18n="did">Script modeled on an ad that sold, prompts and scene direction, every clip checked, edit, captions and sound. AI generated the visuals and voices.</dd></dl>
-        </article>
-
-        <article class="card">
-          <div class="vid">
-            <video data-reel src="media/kestrel-cut.mp4" data-full="media/kestrel.mp4" poster="media/kestrel.jpg" muted loop playsinline preload="metadata"></video>
-            <button class="full" type="button"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span data-i18n="full">Full ad</span>&nbsp;· 1:03</button>
-            <span class="pill">Talking-head</span>
-            <button class="snd" aria-label="Toggle sound" aria-pressed="false"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 5 6m0-6-5 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
-          </div>
-          <h3>Kestrel</h3>
-          <span class="mono prod" data-i18n="kes.prod">Hair care · podcast-set ad</span>
-          <p data-i18n="kes.p">Several speakers on a podcast set, cut tight to the line. Bold word-by-word captions and the product in hand at the right beat.</p>
-          <dl class="bd"><dt data-i18n="lbl.hook">Hook</dt><dd data-i18n="kes.hook">A podcast-set exchange, cut tight to the line.</dd><dt data-i18n="lbl.made">Made with</dt><dd data-i18n="kes.made">Muse, voice reference, CapCut</dd><dt data-i18n="lbl.did">What I did</dt><dd data-i18n="did">Script modeled on an ad that sold, prompts and scene direction, every clip checked, edit, captions and sound. AI generated the visuals and voices.</dd></dl>
-        </article>
-
-        <article class="card">
-          <div class="vid">
-            <video data-reel src="media/wine-cut.mp4" data-full="media/wine.mp4" poster="media/wine.jpg" muted loop playsinline preload="metadata"></video>
-            <button class="full" type="button"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span data-i18n="full">Full ad</span>&nbsp;· 0:37</button>
-            <span class="pill">UGC</span>
-            <button class="snd" aria-label="Toggle sound" aria-pressed="false"><svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 5 6m0-6-5 6"/></svg><svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
-          </div>
-          <h3>Bet me a hundred</h3>
-          <span class="mono prod" data-i18n="wine.prod">Wine glasses · Tavola</span>
-          <p data-i18n="wine.p">A challenge format. The bet is the hook, a numbered blind test keeps people watching, and the reveal pays it off.</p>
-          <dl class="bd"><dt data-i18n="lbl.hook">Hook</dt><dd data-i18n="wine.hook">The bet itself, "Bet me a hundred".</dd><dt data-i18n="lbl.made">Made with</dt><dd>Flow (Nano Banana frames, Omni Flash), CapCut</dd><dt data-i18n="lbl.did">What I did</dt><dd data-i18n="did">Script modeled on an ad that sold, prompts and scene direction, every clip checked, edit, captions and sound. AI generated the visuals and voices.</dd></dl>
-        </article>
-
-      </div>
-      <div class="ctrl">
-        <button id="prev" aria-label="Previous video" data-i18n-aria="work.prev">←</button>
-        <button id="next" aria-label="Next video" data-i18n-aria="work.next">→</button>
-      </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter by format" data-i18n-aria="work.filter"></div>
+    <div class="reel" id="reel" tabindex="0" aria-label="Portfolio videos" data-i18n-aria="work.reel"></div>
+    <div class="ctrl">
+      <button id="prev" type="button" aria-label="Previous video" data-i18n-aria="work.prev">←</button>
+      <button id="next" type="button" aria-label="Next video" data-i18n-aria="work.next">→</button>
     </div>
   </div>
 </section>
@@ -327,41 +261,32 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section id="services">
   <div class="wrap">
     <div class="sec-h">
-      <h2 data-i18n="sv.h2">What I can make for you</h2>
-      <p data-i18n="sv.p">Ads for your brand.</p>
+      <h2 data-i18n="sv.h2">What I make for you</h2>
     </div>
     <ul class="svc">
-      <li><span class="n">01</span><h3 data-i18n="sv.1h">AI UGC and testimonial ads</h3><p data-i18n="sv.1p">Creator-style ads with a cast avatar and every scene generated, cut to feel like real UGC. No shoot, no creator to wait on.</p><span class="bar"></span></li>
-      <li><span class="n">02</span><h3 data-i18n="sv.2h">Animated and claymation ads</h3><p data-i18n="sv.2p">3D, Pixar-style and claymation ads that explain the product through a story and hold attention until the reveal.</p><span class="bar"></span></li>
-      <li><span class="n">03</span><h3 data-i18n="sv.3h">Talking-head and podcast-set ads</h3><p data-i18n="sv.3p">Founder, expert or podcast-style ads cut tight to the line, with word-by-word captions and proof on screen.</p><span class="bar"></span></li>
-      <li><span class="n">04</span><h3 data-i18n="sv.4h">Hook variants and re-cuts</h3><p data-i18n="sv.4p">When your strategist wants new hooks or re-cuts of a winning ad, I deliver them fast, with the body untouched so the test stays clean.</p><span class="bar"></span></li>
-      <li><span class="n">05</span><h3 data-i18n="sv.5h">Any winning ad, rebuilt for your brand</h3><p data-i18n="sv.5p">Send me an ad that is selling in your market. I model its structure and bring it to your product, with your offer and your look.</p><span class="bar"></span></li>
-      <li><span class="n">06</span><h3 data-i18n="sv.6h">VSLs and long-form ads</h3><p data-i18n="sv.6p">I've spent years editing VSLs that sold. I cut long-form for retention: every line backed by a scene, pacing that holds to the offer.</p><span class="bar"></span></li>
+      <li><span class="n">01</span><h3 data-i18n="sv.1h">AI UGC and testimonials</h3><p data-i18n="sv.1p">Realistic creator-style ads with any face you need, including women 55+. No shoot, no creator to wait on.</p></li>
+      <li><span class="n">02</span><h3 data-i18n="sv.2h">Pixar/3D and claymation</h3><p data-i18n="sv.2p">Story-led animation that explains the product and holds attention until the reveal.</p></li>
+      <li><span class="n">03</span><h3 data-i18n="sv.3h">Talking-head and podcast</h3><p data-i18n="sv.3p">Founder, expert or podcast-style ads, cut tight to the line, with word-by-word captions.</p></li>
+      <li><span class="n">04</span><h3 data-i18n="sv.4h">Hook variants and re-cuts</h3><p data-i18n="sv.4p">When the brief asks for new hooks or re-cuts of a winner, I deliver fast. The body stays the same, so the test stays clean.</p></li>
+      <li><span class="n">05</span><h3 data-i18n="sv.5h">A winning ad, rebuilt for your brand</h3><p data-i18n="sv.5p">Send me an ad that is selling in your market. I keep its structure and rebuild it for your product and offer.</p></li>
+      <li><span class="n">06</span><h3 data-i18n="sv.6h">VSLs and long-form</h3><p data-i18n="sv.6p">Every line backed by a scene, pacing that holds to the offer. 16:9 or vertical.</p></li>
     </ul>
-    <p class="svc-note" data-i18n="sv.note">Vertical 9:16 first, for Meta, TikTok, YouTube Shorts and Reels. Already have footage? I edit your UGC and creator content too.</p>
+    <p class="svc-note" data-i18n="sv.note">Vertical 9:16 first, for Meta, TikTok, YouTube Shorts and Reels. I also edit your own UGC and creator footage.</p>
   </div>
 </section>
 
 <section id="method">
   <div class="wrap">
     <div class="sec-h">
-      <h2 data-i18n="m.h2">How an ad gets made</h2>
-      <p data-i18n="m.p">My process, from a reference that already works to a clean file you can test.</p>
+      <h2 data-i18n="m.h2">How I work</h2>
+      <p data-i18n="m.p">From your brief to a file you can test.</p>
     </div>
-    <div class="steps six">
-      <div class="step"><span class="mono">01</span><h3 data-i18n="m.1h">Find the structure</h3><p data-i18n="m.1p">I break down an ad that is already scaling: what it wants the viewer to feel and where it takes them. The structure, not the frames.</p></div>
-      <div class="step"><span class="mono">02</span><h3 data-i18n="m.2h">Bring the copy to life</h3><p data-i18n="m.2p">You send the script and the references. I break the copy down line by line and plan the scene that sells each one.</p></div>
-      <div class="step"><span class="mono">03</span><h3 data-i18n="m.3h">Approve face and product</h3><p data-i18n="m.3p">The character and the product get approved before any scene is generated, so they stay consistent across every cut.</p></div>
-      <div class="step"><span class="mono">04</span><h3 data-i18n="m.4h">Prove every line</h3><p data-i18n="m.4p">Each line of the script gets a scene that shows it, and the expression matches the line. Everything is moving video.</p></div>
-      <div class="step"><span class="mono">05</span><h3 data-i18n="m.5h">Cut for retention</h3><p data-i18n="m.5p">Pacing, captions and sound design picked to keep people watching. If the brief asks for hook variants, they ship together, ready to test.</p></div>
-      <div class="step"><span class="mono">06</span><h3 data-i18n="m.6h">Deliver clean</h3><p data-i18n="m.6p">One final MP4 plus the editable project, with a fixed file name so nobody gets lost between versions.</p></div>
-    </div>
-    <h3 class="sub" data-i18n="c.sub">What every cut is doing</h3>
-    <div class="steps">
-      <div class="step"><span class="mono">01</span><h3 data-i18n="c.1h">Hook</h3><p data-i18n="c.1p">The opening line and first image get their own edit, because that's where retention starts.</p><span class="mono kpi" data-i18n="c.1k">Read by hook rate</span></div>
-      <div class="step"><span class="mono">02</span><h3 data-i18n="c.2h">Hold</h3><p data-i18n="c.2p">Pacing, captions and a new visual beat every few seconds keep attention moving through the body.</p><span class="mono kpi" data-i18n="c.2k">Read by hold rate</span></div>
-      <div class="step"><span class="mono">03</span><h3 data-i18n="c.3h">Proof</h3><p data-i18n="c.3p">Demos, comparisons and social proof sit where the viewer's doubt appears, not at the end.</p><span class="mono kpi" data-i18n="c.3k">Read by CTR and CPC</span></div>
-      <div class="step"><span class="mono">04</span><h3 data-i18n="c.4h">Close</h3><p data-i18n="c.4p">One clear offer and one call to action, placed when the viewer is ready to act.</p><span class="mono kpi" data-i18n="c.4k">Read by CPA</span></div>
+    <div class="steps five">
+      <div class="step"><span class="mono">01</span><h3 data-i18n="m.1h">Brief</h3><p data-i18n="m.1p">Your copywriter or strategist sends the script and references. I break it down line by line.</p></div>
+      <div class="step"><span class="mono">02</span><h3 data-i18n="m.2h">Scenes with AI</h3><p data-i18n="m.2p">I plan and generate a scene that proves each line. Face and product get approved first, so they stay the same in every cut.</p></div>
+      <div class="step"><span class="mono">03</span><h3 data-i18n="m.3h">QC every clip</h3><p data-i18n="m.3p">I check hands, mouth, eyes and label. If something looks off, I generate it again.</p></div>
+      <div class="step"><span class="mono">04</span><h3 data-i18n="m.4h">Cut for retention</h3><p data-i18n="m.4p">Pacing, captions and sound picked to keep people watching until the offer. The edit the ad needs, not the pretty one.</p></div>
+      <div class="step"><span class="mono">05</span><h3 data-i18n="m.5h">Hook variants</h3><p data-i18n="m.5p">When the brief asks for them, hook variants ship with the main cut, ready to test. You get the MP4 and the editable project.</p></div>
     </div>
     <h3 class="sub" data-i18n="n.sub">How I read the numbers</h3>
     <div class="steps num">
@@ -376,30 +301,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section id="stack">
   <div class="wrap">
     <div class="sec-h">
-      <h2 data-i18n="s.h2">What I work with</h2>
-      <p data-i18n="s.p">The formats I edit and the tools behind every ad.</p>
+      <h2 data-i18n="s.h2">Tools</h2>
     </div>
     <div class="cols">
-      <div class="col">
-        <h3 data-i18n="s.formats">Formats</h3>
-        <ul class="tags" data-i18n="s.formats.list"><li>UGC</li><li>AI UGC</li><li>3D animated ads</li><li>Claymation ads</li><li>Talking-head</li><li>Podcast-set ads</li><li>Testimonial ads</li><li>Short-form ads</li><li>And more</li></ul>
-      </div>
-      <div class="col">
-        <h3 data-i18n="s.ai">AI toolkit</h3>
-        <p class="grp" data-i18n="s.g.video">Video</p>
-        <ul class="tags"><li data-i18n="s.hf">Higgsfield (every major model on it)</li><li>Omni Flash</li><li>Kling</li><li>Seedance</li><li>Wan</li><li>Muse</li><li>HeyGen</li></ul>
-        <p class="grp" data-i18n="s.g.image">Image</p>
-        <ul class="tags"><li>Nano Banana Pro</li><li>Seedream</li><li>GPT Image</li><li>Soul 2.0</li></ul>
-        <p class="grp" data-i18n="s.g.voice">Voice</p>
-        <ul class="tags"><li>ElevenLabs</li><li>MiniMax</li><li>VoiceStudio</li></ul>
-      </div>
-      <div class="col">
-        <h3 data-i18n="s.edit">Editing</h3>
-        <p class="grp" data-i18n="s.g.soft">Software</p>
-        <ul class="tags"><li>Premiere Pro</li><li>CapCut</li></ul>
-        <p class="grp" data-i18n="s.g.craft">Craft</p>
-        <ul class="tags" data-i18n="s.craft.list"><li>Retention-first pacing</li><li>Captions that hold attention</li><li>Sound design</li><li>Retention cuts</li><li>Hook variants</li><li>Creative testing</li></ul>
-      </div>
+      <div class="col"><h3 data-i18n="s.edit">Editing</h3><ul class="tags"><li>Premiere Pro</li><li>CapCut</li></ul></div>
+      <div class="col"><h3 data-i18n="s.ai">AI video and image</h3><ul class="tags"><li>Higgsfield (Kling, Seedance, Nano Banana Pro)</li><li>Omni Flash</li><li>HeyGen</li></ul></div>
+      <div class="col"><h3 data-i18n="s.voice">Voice</h3><ul class="tags"><li>ElevenLabs</li><li>MiniMax</li></ul></div>
     </div>
   </div>
 </section>
@@ -410,9 +317,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <img class="me gone" id="me" src="media/miguel.jpg" alt="Miguel Albert">
       <div>
         <div class="sec-h" style="margin-bottom:20px"><h2 data-i18n="a.h2">Who is cutting your ad</h2></div>
-        <p data-i18n="a.1">I edit and create AI video ads for DTC brands, built to hold attention until the offer and protect your ROAS. Your strategist sends the brief. I bring it to life: a scene that proves every line, and pacing, captions and sound picked to keep people watching. Only the editing the ad needs.</p>
+        <p data-i18n="a.1">I'm Miguel Albert. Call me Albert. I edit and create AI video ads for DTC brands. The strategist sends the brief; I bring it to life and make it sell.</p>
         <p data-i18n="a.2">In direct response I've edited ads and VSLs that sold multiple 7 figures, including one of the most-cloned ads in its market this year. I read hook rate, hold rate, CTR, CPA and ROAS, so every next edit has a reason. On time, every time.</p>
-        <p data-i18n="a.3">I'm Miguel Albert, but you can call me Albert. I'm from Teresina, Brazil. Before direct response I edited at video agencies, and I've run channels of my own that made money too.</p>
+        <p data-i18n="a.3">Before direct response, I edited at video agencies.</p>
       </div>
     </div>
   </div>
@@ -421,21 +328,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <section id="close">
   <div class="wrap close">
     <h2 data-i18n="cl.h2">Got a brief? <em>Send it.</em></h2>
-    <p data-i18n="cl.p">Send me a video and I'll make a test edit. Every way to reach me is below.</p>
-    <h3 class="wwh" data-i18n="w.h">How we'd work</h3>
-    <ol class="ww">
-      <li><span class="mono">01</span><span data-i18n="w.1">You send the brief: script, hooks and references</span></li>
-      <li><span class="mono">02</span><span data-i18n="w.2">I break down the script and plan every scene</span></li>
-      <li><span class="mono">03</span><span data-i18n="w.3">I produce and cut the first version</span></li>
-      <li><span class="mono">04</span><span data-i18n="w.4">You review, I revise</span></li>
-      <li><span class="mono">05</span><span data-i18n="w.5">You get the final MP4 and the editable project</span></li>
-    </ol>
+    <p data-i18n="cl.p">Send me a video and I'll make a test edit.</p>
     <div class="cta">
-      <a class="btn main" href="https://www.linkedin.com/in/miguel-albert/" target="_blank" rel="noopener" data-i18n="cta.linkedin">Message me on LinkedIn</a>
-      <a class="btn" href="mailto:miguelalbert38@gmail.com">miguelalbert38@gmail.com</a>
+      <a class="btn main" href="mailto:miguelalbert38@gmail.com">miguelalbert38@gmail.com</a>
       <a class="btn" href="https://wa.me/5586994694008" target="_blank" rel="noopener">WhatsApp +55 86 99469-4008</a>
-      <a class="btn" id="cvpdf" href="cv-en.pdf" download data-i18n="cta.cv">Download CV (PDF)</a>
+      <a class="btn" href="https://www.linkedin.com/in/miguel-albert/" target="_blank" rel="noopener">LinkedIn · in/miguel-albert</a>
+      <a class="btn" href="https://x.com/albertSiqi" target="_blank" rel="noopener">X · @albertSiqi</a>
+      <a class="btn sm" id="cvpdf" href="cv-en.pdf" download data-i18n="cta.cv">Download CV (PDF)</a>
     </div>
+    <p class="avail mono" data-i18n="cl.avail">Available on US hours. Based in Brazil.</p>
   </div>
 </section>
 </main>
@@ -449,99 +350,70 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <footer>
   <div class="wrap">
-    <span class="mono" data-i18n="f.1">Miguel Albert · AI video editor for DTC brands · miguelalbert38@gmail.com</span>
-    <span class="mono" data-i18n="f.2"><a href="cv.html">CV</a> · Teresina, Brazil</span>
+    <span class="mono" data-i18n="f.1">Miguel Albert · AI Video Editor &amp; Creator for DTC Brands</span>
+    <span class="mono" data-i18n="f.2"><a href="cv.html">CV</a> · Based in Brazil</span>
   </div>
 </footer>
 
 <script>
 (function(){
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var lang = 'en';
 
   /* ---------- language: EN is the page default, PT is optional ---------- */
   var PT = {
-    'nav.aria':'Seções','nav.hook':'Gancho','nav.work':'Trabalhos','nav.method':'Método','nav.stack':'Stack','nav.close':'Contato',
-    'hero.kicker':'Editor de vídeo com IA para marcas DTC',
+    'nav.aria':'Seções','nav.hook':'Gancho','nav.work':'Vídeos','nav.method':'Processo','nav.stack':'Stack','nav.close':'Contato',
+    'hero.kicker':'Editor e criador de vídeo com IA para marcas DTC',
     'hero.h1':'Os três primeiros segundos decidem o anúncio. <em>Os meus param o scroll.</em>',
-    'hero.lede':'Sou o Miguel Albert. Crio e edito anúncios em vídeo com IA que vendem para marcas DTC: UGC, talking-head, 3D, claymation e mais. 3 anos editando vídeo, 2 deles em resposta direta.',
-    'hero.cta1':'Ver os vídeos','cta.linkedin':'Fale comigo no LinkedIn','cta.cv':'Baixar CV (PDF)',
+    'hero.lede':'Sou o Miguel Albert. O seu estrategista manda o briefing. Eu crio as cenas com IA e edito o anúncio para vender: uma cena para cada fala, corte para retenção.',
+    'hero.cta1':'Ver os vídeos','hero.cta2':'Mandar um briefing','hero.tc':'Reel de ganchos',
+    'hero.phone':'Reel de ganchos: os primeiros segundos de cada anúncio',
+    'cta.cv':'Baixar CV (PDF)',
     'fact.1':'Anúncios e VSLs que venderam múltiplos 7 dígitos',
-    'fact.2':'Um dos anúncios mais clonados do mercado dele neste ano',
+    'fact.2':'Um dos anúncios mais clonados do mercado este ano',
     'fact.3':'No prazo, sempre',
-    'hero.phone':'Prévia de um anúncio em claymation',
-    'work.h2':'O corpo do anúncio',
-    'work.p':'Cinco edições para marcas conceito fictícias, modeladas em anúncios que venderam. Cada card mostra um corte curto. Toque em “Ver inteiro” para assistir ao anúncio todo, ou no alto-falante para ouvir.','full':'Ver inteiro','close':'Fechar',
-    'work.reel':'Vídeos do portfólio, role para o lado','work.prev':'Vídeo anterior','work.next':'Próximo vídeo','snd':'Ligar ou desligar o som',
-    'lbl.hook':'Gancho','lbl.made':'Feito com','lbl.did':'O que eu fiz',
-    'did':'Roteiro modelado num anúncio que vendeu, prompts e direção de cena, revisão de cada clipe, edição, legendas e som. A IA gerou as imagens e as vozes.',
-    'pill.3d':'Anúncio em 3D','pill.clay':'Anúncio em claymation',
-    'wine.prod':'Taças de vinho · Tavola',
-    'wine.p':'Formato de desafio. A aposta é o gancho, um teste cego numerado prende a atenção e a revelação fecha.',
-    'wine.hook':'A própria aposta, "Bet me a hundred".',
-    'teeth.prod':'Saúde bucal · Brightmoor',
-    'teeth.p':'Animação narrativa. Gancho de curiosidade, uma cena por batida, legendas queimadas e o produto revelado na virada.',
-    'teeth.hook':'Uma pergunta de curiosidade sobre dentes amarelos.',
-    'teeth.made':'Frames no Nano Banana, Muse, narração no VoiceStudio, CapCut',
-    'frag.p':'Personagens de massinha discutem a comparação. Legendas grandes de palavra-chave, trocas rápidas de cena e fechamento com prova e garantia.',
-    'frag.hook':'Briga de preço: $180 contra $29.',
-    'sleep.prod':'Sono · Hush',
-    'sleep.p':'Um depoimento que abre no resultado, volta ao problema e chega ao produto com ritmo calmo e um CTA suave.',
-    'sleep.hook':'Abre no resultado e depois volta ao problema.',
-    'sleep.made':'Flow, voz no VoiceStudio, CapCut',
-    'kes.prod':'Cabelo · anúncio em cenário de podcast',
-    'kes.p':'Vários falantes em um cenário de podcast, cortados rente à fala. Legendas palavra por palavra e o produto na mão no momento certo.',
-    'kes.hook':'Uma troca no podcast, cortada rente à fala.',
-    'kes.made':'Muse, referência de voz, CapCut',
-    'sv.h2':'O que eu posso criar para você','sv.p':'Anúncios para a sua marca.',
-    'sv.1h':'Anúncios UGC e de depoimento com IA','sv.1p':'Anúncios no estilo creator, com avatar escolhido e cada cena gerada, editados para parecer UGC real. Sem gravação, sem esperar creator.',
-    'sv.2h':'Anúncios animados e em claymation','sv.2p':'Anúncios em 3D, estilo Pixar e claymation que explicam o produto com uma história e prendem a atenção até a revelação.',
-    'sv.3h':'Talking-head e cenário de podcast','sv.3p':'Anúncios com fundador, especialista ou em formato de podcast, cortados rente à fala, com legendas palavra por palavra e prova na tela.',
-    'sv.4h':'Variações de hook e recortes','sv.4p':'Quando o seu estrategista quer hooks novos ou recortes de um anúncio vencedor, eu entrego rápido, com o corpo intacto para o teste continuar limpo.',
-    'sv.5h':'Qualquer anúncio vencedor, refeito para a sua marca','sv.5p':'Me mande um anúncio que está vendendo no seu mercado. Eu modelo a estrutura e trago para o seu produto, com a sua oferta e a sua cara.',
-    'sv.6h':'VSLs e anúncios longos','sv.6p':'Passei anos editando VSLs que venderam. Edito formatos longos para retenção: cada fala sustentada por uma cena, num ritmo que segura até a oferta.',
-    'sv.note':'Vertical 9:16 primeiro, para Meta, TikTok, YouTube Shorts e Reels. Já tem material gravado? Também edito o UGC e o conteúdo dos seus creators.',
-    'm.h2':'Como um anúncio é feito',
-    'm.p':'Meu processo, de uma referência que já funciona até um arquivo limpo, pronto para testar.',
-    'm.1h':'Achar a estrutura','m.1p':'Decupo um anúncio que já está escalando: o que ele quer que o espectador sinta e para onde o leva. A estrutura, não os frames.',
-    'm.2h':'Dar vida à copy','m.2p':'Você manda o roteiro e as referências. Eu destrincho a copy fala por fala e planejo a cena que vende cada uma.',
-    'm.3h':'Aprovar rosto e produto','m.3p':'O personagem e o produto são aprovados antes de gerar qualquer cena, para ficarem iguais em todos os cortes.',
-    'm.4h':'Provar cada fala','m.4p':'Cada fala do roteiro ganha uma cena que a mostra, e a expressão combina com a fala. Tudo é vídeo em movimento.',
-    'm.5h':'Cortar para retenção','m.5p':'Ritmo, legendas e sound design escolhidos para manter as pessoas assistindo. Se o briefing pede variações de hook, elas saem juntas, prontas para testar.',
-    'm.6h':'Entregar limpo','m.6p':'Um MP4 final e o projeto editável, com nome de arquivo fixo para ninguém se perder entre versões.',
-    'c.sub':'O que cada corte está fazendo',
-    'c.1h':'Gancho','c.1p':'A primeira fala e a primeira imagem ganham uma edição própria, porque é ali que a retenção começa.','c.1k':'Medido pelo hook rate',
-    'c.2h':'Retenção','c.2p':'Ritmo, legendas e uma batida visual nova a cada poucos segundos mantêm a atenção no corpo do anúncio.','c.2k':'Medido pelo hold rate',
-    'c.3h':'Prova','c.3p':'Demonstrações, comparações e prova social ficam onde a dúvida do espectador aparece, não no final.','c.3k':'Medido pelo CTR e pelo CPC',
-    'c.4h':'Fechamento','c.4p':'Uma oferta clara e um CTA, colocados quando o espectador está pronto para agir.','c.4k':'Medido pelo CPA',
+    'work.h2':'Formatos de anúncio com IA',
+    'work.p':'Anúncios conceito que eu fiz para marcas fictícias, modelados em anúncios que venderam. Cada card mostra um corte curto. Toque em “Ver inteiro” para assistir ao anúncio todo.',
+    'work.filter':'Filtrar por formato','work.reel':'Vídeos do portfólio','work.prev':'Vídeo anterior','work.next':'Próximo vídeo',
+    'full':'Ver inteiro','close':'Fechar','snd':'Ligar ou desligar o som','all':'Todos','spec':'Anúncio conceito, marca fictícia',
+    'sv.h2':'O que eu faço para você',
+    'sv.1h':'UGC e depoimento com IA','sv.1p':'Anúncios realistas no estilo creator, com o rosto que você precisar, inclusive mulheres 55+. Sem gravação, sem esperar creator.',
+    'sv.2h':'Pixar/3D e claymation','sv.2p':'Animação com história, que explica o produto e prende a atenção até a revelação.',
+    'sv.3h':'Talking-head e podcast','sv.3p':'Anúncios com fundador, especialista ou em formato de podcast, cortados rente à fala, com legenda palavra por palavra.',
+    'sv.4h':'Variações de hook e recortes','sv.4p':'Quando o briefing pede hooks novos ou recortes de um vencedor, eu entrego rápido. O corpo fica igual, então o teste continua limpo.',
+    'sv.5h':'Um anúncio vencedor, refeito para a sua marca','sv.5p':'Me mande um anúncio que está vendendo no seu mercado. Eu mantenho a estrutura e refaço para o seu produto e a sua oferta.',
+    'sv.6h':'VSLs e formatos longos','sv.6p':'Cada fala sustentada por uma cena, num ritmo que segura até a oferta. 16:9 ou vertical.',
+    'sv.note':'Vertical 9:16 primeiro, para Meta, TikTok, YouTube Shorts e Reels. Também edito o UGC e o material gravado dos seus creators.',
+    'm.h2':'Como eu trabalho','m.p':'Do seu briefing a um arquivo pronto para testar.',
+    'm.1h':'Briefing','m.1p':'O seu copywriter ou estrategista manda o roteiro e as referências. Eu destrincho fala por fala.',
+    'm.2h':'Cenas com IA','m.2p':'Planejo e gero uma cena que prova cada fala. Rosto e produto são aprovados antes, para ficarem iguais em todos os cortes.',
+    'm.3h':'QC de cada clipe','m.3p':'Confiro mãos, boca, olhos e rótulo. Se algo estiver errado, eu gero de novo.',
+    'm.4h':'Corte para retenção','m.4p':'Ritmo, legendas e som escolhidos para a pessoa assistir até a oferta. A edição que o anúncio precisa, não a bonita.',
+    'm.5h':'Variações de hook','m.5p':'Quando o briefing pede, as variações de hook saem junto com o corte principal, prontas para testar. Você recebe o MP4 e o projeto editável.',
     'n.sub':'Como eu leio os números',
     'n.1h':'O CPA decide','n.1p':'É o número que decide se um anúncio continua no ar. As outras métricas me dizem o que mudar na edição.',
     'n.2h':'Hook rate baixo','n.2p':'Troco os três primeiros segundos: uma nova fala de abertura, uma nova primeira imagem, uma nova quebra de padrão.',
     'n.3h':'O gancho funciona, a retenção cai','n.3p':'Ajusto o ritmo do corpo e levo a prova para onde a dúvida aparece.',
     'n.4h':'Clique barato, sem venda','n.4p':'O gancho está parando curiosos, não compradores. Refaço a abertura para a pessoa certa.',
-    's.h2':'Com o que eu trabalho',
-    's.p':'Os formatos que edito e as ferramentas por trás de cada anúncio.',
-    's.formats':'Formatos',
-    's.formats.list':'<li>UGC</li><li>UGC com IA</li><li>Anúncios em 3D</li><li>Anúncios em claymation</li><li>Talking-head</li><li>Anúncios em cenário de podcast</li><li>Anúncios de depoimento</li><li>Anúncios curtos</li><li>E muito mais</li>',
-    's.ai':'Ferramentas de IA','s.g.video':'Vídeo','s.g.image':'Imagem','s.hf':'Higgsfield (todos os principais modelos dele)','s.g.voice':'Voz',
-    's.edit':'Edição','s.g.soft':'Programas','s.g.craft':'Técnica',
-    's.craft.list':'<li>Ritmo pensado para retenção</li><li>Legendas que prendem a atenção</li><li>Sound design</li><li>Cortes de retenção</li><li>Variações de hook</li><li>Teste de criativo</li>',
+    's.h2':'Ferramentas','s.edit':'Edição','s.ai':'Vídeo e imagem com IA','s.voice':'Voz',
     'a.h2':'Quem está editando o seu anúncio',
-    'a.1':'Eu edito e crio anúncios em vídeo com IA para marcas DTC, feitos para prender a atenção até a oferta e proteger o seu ROAS. O seu estrategista manda o briefing. Eu dou vida a ele: uma cena que prova cada fala, e ritmo, legendas e som escolhidos para a pessoa continuar assistindo. Só a edição que o anúncio precisa.',
-    'a.2':'Em resposta direta, editei anúncios e VSLs que venderam múltiplos 7 dígitos, incluindo um dos anúncios mais clonados do mercado dele neste ano. Eu leio hook rate, hold rate, CTR, CPA e ROAS, então cada próxima edição tem um motivo. No prazo, sempre.','a.3':'Sou o Miguel Albert, mas pode me chamar de Albert. Sou de Teresina, Brasil. Antes da resposta direta, editei em agências de vídeo, e também tive canais próprios que deram dinheiro.',
+    'a.1':'Sou o Miguel Albert. Pode me chamar de Albert. Edito e crio anúncios em vídeo com IA para marcas DTC. O estrategista manda o briefing; eu dou vida a ele e faço vender.',
+    'a.2':'Em resposta direta, editei anúncios e VSLs que venderam múltiplos 7 dígitos, incluindo um dos anúncios mais clonados do mercado este ano. Eu leio hook rate, hold rate, CTR, CPA e ROAS, então cada próxima edição tem um motivo. No prazo, sempre.',
+    'a.3':'Antes da resposta direta, editei em agências de vídeo.',
     'cl.h2':'Tem um briefing? <em>Manda.</em>',
-    'cl.p':'Mande um vídeo e eu faço uma edição de teste. Aqui embaixo estão todos os jeitos de falar comigo.',
-    'w.h':'Como a gente trabalharia',
-    'w.1':'Você manda o briefing: roteiro, ganchos e referências','w.2':'Eu decupo o roteiro e planejo cada cena','w.3':'Eu produzo e edito a primeira versão','w.4':'Você revisa, eu ajusto','w.5':'Você recebe o MP4 final e o projeto editável',
-    'f.1':'Miguel Albert · Editor de vídeo com IA para marcas DTC · miguelalbert38@gmail.com',
-    'f.2':'<a href="cv.html">CV</a> · Teresina, Brasil'
+    'cl.p':'Mande um vídeo e eu faço uma edição de teste.',
+    'cl.avail':'Disponível no horário dos EUA. Moro no Brasil.',
+    'f.1':'Miguel Albert · Editor e criador de vídeo com IA para marcas DTC',
+    'f.2':'<a href="cv.html">CV</a> · Moro no Brasil'
   };
+  var EN_DYN = {'full':'Full ad','snd':'Toggle sound','all':'All','spec':'Concept ad, fictional brand'};
+  function t(k){ return lang === 'pt' ? PT[k] : EN_DYN[k]; }
   var META = {
-    en:{title:'Miguel Albert · AI Video Editor for DTC Brands', desc:'AI video editor for DTC brands. UGC, talking-head, 3D and claymation ads that sell, built for hook rate and retention.'},
-    pt:{title:'Miguel Albert · Editor de vídeo com IA para marcas DTC', desc:'Editor de vídeo com IA para marcas DTC. Anúncios UGC, talking-head, 3D e claymation que vendem, feitos para gancho e retenção.'}
+    en:{title:'Miguel Albert · AI Video Editor & Creator for DTC Brands', desc:'AI video editor and creator for DTC brands. 3D, claymation, AI UGC and podcast ads, edited for retention.'},
+    pt:{title:'Miguel Albert · Editor e criador de vídeo com IA para marcas DTC', desc:'Editor e criador de vídeo com IA para marcas DTC. Anúncios em 3D, claymation, UGC com IA e podcast, editados para retenção.'}
   };
   var tNodes = [].slice.call(document.querySelectorAll('[data-i18n]'));
   var aNodes = [].slice.call(document.querySelectorAll('[data-i18n-aria]'));
-  var sndBtns = [].slice.call(document.querySelectorAll('.snd'));
   tNodes.forEach(function(n){ n._en = n.innerHTML; });
   aNodes.forEach(function(n){ n._en = n.getAttribute('aria-label'); });
   var langBtns = [].slice.call(document.querySelectorAll('.seg button'));
@@ -549,18 +421,19 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   var cvpdf = document.getElementById('cvpdf');
 
   function setLang(l, save){
-    l = (l === 'pt') ? 'pt' : 'en';
-    var pt = l === 'pt';
+    lang = (l === 'pt') ? 'pt' : 'en';
+    var pt = lang === 'pt';
     tNodes.forEach(function(n){ var k = n.getAttribute('data-i18n'); n.innerHTML = (pt && PT[k] != null) ? PT[k] : n._en; });
     aNodes.forEach(function(n){ var k = n.getAttribute('data-i18n-aria'); n.setAttribute('aria-label', (pt && PT[k] != null) ? PT[k] : n._en); });
-    sndBtns.forEach(function(b){ b.setAttribute('aria-label', pt ? PT.snd : 'Toggle sound'); });
-    langBtns.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === l)); });
+    langBtns.forEach(function(b){ b.setAttribute('aria-pressed', String(b.getAttribute('data-set') === lang)); });
     document.documentElement.lang = pt ? 'pt-BR' : 'en';
-    document.title = META[l].title;
-    if (descTag) descTag.setAttribute('content', META[l].desc);
+    document.title = META[lang].title;
+    if (descTag) descTag.setAttribute('content', META[lang].desc);
     cvpdf.setAttribute('href', pt ? 'cv-pt.pdf' : 'cv-en.pdf');
+    [].slice.call(document.querySelectorAll('.snd')).forEach(function(b){ b.setAttribute('aria-label', t('snd')); });
+    if (DATA) render();
     if (save) {
-      try { localStorage.setItem('lang', l); } catch(e){}
+      try { localStorage.setItem('lang', lang); } catch(e){}
       try {
         var u = new URL(location.href);
         if (pt) u.searchParams.set('lang','pt'); else u.searchParams.delete('lang');
@@ -568,6 +441,121 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       } catch(e){}
     }
   }
+
+  /* ---------- sound: only one video with sound at a time ---------- */
+  var SVG_OFF = '<svg class="off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 5 6m0-6-5 6"/></svg>';
+  var SVG_ON = '<svg class="on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
+  function muteAll(except){
+    [].slice.call(document.querySelectorAll('video[data-snd]')).forEach(function(o){
+      if (o === except) return;
+      o.muted = true;
+      var b = o.parentNode.querySelector('.snd'); if (b) b.setAttribute('aria-pressed','false');
+    });
+  }
+  function play(v){ try { var p = v.play(); if (p && p.catch) p.catch(function(){}); } catch(e){} }
+  document.addEventListener('click', function(e){
+    var b = e.target.closest && e.target.closest('.snd');
+    if (!b) return;
+    var v = b.parentNode.querySelector('video');
+    var turnOn = v.muted;
+    muteAll(null);
+    if (turnOn) { ensureSrc(v); v.muted = false; b.setAttribute('aria-pressed','true'); }
+    play(v);
+  });
+
+  /* ---------- videos from data/videos.json ---------- */
+  var DATA = null, filter = 'all';
+  var reelEl = document.getElementById('reel'), filtersEl = document.getElementById('filters');
+  var io = null;
+  function ensureSrc(v){ if (!v.getAttribute('src') && v.dataset.src) { v.src = v.dataset.src; } }
+  if ('IntersectionObserver' in window) {
+    io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var v = e.target;
+        if (e.isIntersecting) ensureSrc(v);
+        if (reduce || document.getElementById('player').open) { v.pause(); return; }
+        if (e.isIntersecting && e.intersectionRatio > 0.6) play(v); else v.pause();
+      });
+    }, {threshold:[0,0.6,1], rootMargin:'200px 0px'});
+  }
+  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function render(){
+    var vids = DATA.videos.filter(function(v){ return v.section === 'spec'; });
+    var order = DATA.formatOrder;
+    var present = order.filter(function(f){ return vids.some(function(v){ return v.format === f; }); });
+    if (filter !== 'all' && present.indexOf(filter) < 0) filter = 'all';
+    var fh = '<button type="button" data-f="all" aria-pressed="' + (filter==='all') + '">' + t('all') + '<span class="ct">' + vids.length + '</span></button>';
+    present.forEach(function(f){
+      var n = vids.filter(function(v){ return v.format === f; }).length;
+      fh += '<button type="button" data-f="' + esc(f) + '" aria-pressed="' + (filter===f) + '">' + esc(f) + '<span class="ct">' + n + '</span></button>';
+    });
+    filtersEl.innerHTML = present.length > 1 ? fh : '';
+    var list = vids.filter(function(v){ return filter === 'all' || v.format === filter; });
+    list.sort(function(a,b){ return order.indexOf(a.format) - order.indexOf(b.format) || a.id.localeCompare(b.id); });
+    if (io) io.disconnect();
+    reelEl.innerHTML = list.map(function(v){
+      var wide = v.aspect === '16:9';
+      return '<article class="card' + (wide ? ' wide' : '') + '">' +
+        '<div class="vid"><video data-snd data-src="' + esc(v.cut || v.file) + '" data-full="' + esc(v.file) + '" poster="' + esc(v.poster) + '" muted loop playsinline preload="none"' + (wide ? ' data-wide="1"' : '') + '></video>' +
+        '<button class="full" type="button"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>' + t('full') + (v.duration ? '&nbsp;· ' + esc(v.duration) : '') + '</button>' +
+        '<span class="pill">' + esc(v.format) + '</span>' +
+        '<button class="snd" type="button" aria-label="' + t('snd') + '" aria-pressed="false">' + SVG_OFF + SVG_ON + '</button></div>' +
+        '<span class="mono lbl">' + esc(v.format) + ' · ' + esc(v.niche[lang]) + ' · ' + esc(v.brand) + '</span>' +
+        '<h3>' + esc(v.title[lang]) + '</h3>' +
+        '<p>' + esc(v.desc[lang]) + '</p>' +
+        '<span class="mono spec">' + t('spec') + '</span>' +
+        '</article>';
+    }).join('');
+    [].slice.call(reelEl.querySelectorAll('video')).forEach(function(v){
+      if (io) io.observe(v); else { v.src = v.dataset.src; v.controls = true; }
+    });
+  }
+  filtersEl.addEventListener('click', function(e){
+    var b = e.target.closest('button[data-f]'); if (!b) return;
+    filter = b.getAttribute('data-f'); render();
+    reelEl.scrollLeft = 0;
+  });
+
+  /* full ad player */
+  var dlg = document.getElementById('player'), pv = dlg.querySelector('video'), lastVid = null;
+  reelEl.addEventListener('click', function(e){
+    var b = e.target.closest('.full'); if (!b) return;
+    var v = b.parentNode.querySelector('video');
+    [].slice.call(document.querySelectorAll('video[data-snd]')).forEach(function(o){ o.pause(); });
+    muteAll(null);
+    lastVid = v;
+    dlg.classList.toggle('wide', !!v.dataset.wide);
+    pv.src = v.getAttribute('data-full'); pv.poster = v.poster; pv.muted = false;
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
+    play(pv);
+  });
+  function closePlayer(){ pv.pause(); pv.removeAttribute('src'); pv.load(); if (dlg.open) dlg.close(); }
+  dlg.querySelector('.x').addEventListener('click', closePlayer);
+  dlg.addEventListener('click', function(e){ if (e.target === dlg || e.target.classList.contains('box')) closePlayer(); });
+  dlg.addEventListener('close', function(){
+    pv.pause();
+    if (!reduce) { play(hv); if (lastVid) play(lastVid); }
+  });
+
+  /* carousel buttons (phones) */
+  function step(dir){
+    var c = reelEl.querySelector('.card'); if (!c) return;
+    reelEl.scrollBy({left: dir * (c.getBoundingClientRect().width + 16), behavior: reduce ? 'auto' : 'smooth'});
+  }
+  document.getElementById('prev').addEventListener('click', function(){step(-1);});
+  document.getElementById('next').addEventListener('click', function(){step(1);});
+  reelEl.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+  });
+
+  /* hero reel timecode */
+  var hv = document.getElementById('heroVid'), tc = document.getElementById('tc');
+  function pad(n){return (n<10?'0':'')+n;}
+  hv.addEventListener('timeupdate', function(){ tc.textContent = '00:' + pad(Math.floor(hv.currentTime)); });
+  if (reduce) { hv.removeAttribute('autoplay'); hv.pause(); hv.controls = true; }
+
+  /* language start */
   langBtns.forEach(function(b){ b.addEventListener('click', function(){ setLang(b.getAttribute('data-set'), true); }); });
   var start = 'en';
   try {
@@ -576,6 +564,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     else if (localStorage.getItem('lang') === 'pt') start = 'pt';
   } catch(e){}
   setLang(start, false);
+
+  fetch('data/videos.json', {cache:'no-cache'}).then(function(r){ return r.json(); }).then(function(d){ DATA = d; render(); })
+    .catch(function(){ reelEl.innerHTML = '<p class="empty">Videos could not load. Please refresh.</p>'; });
 
   /* playhead follows scroll */
   var head = document.getElementById('head');
@@ -593,74 +584,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   window.addEventListener('scroll', onScroll, {passive:true});
   window.addEventListener('resize', onScroll);
   onScroll();
-
-  /* hero timecode */
-  var hv = document.getElementById('heroVid'), tc = document.getElementById('tc');
-  function pad(n){return (n<10?'0':'')+n;}
-  hv.addEventListener('timeupdate', function(){
-    var t = hv.currentTime, f = Math.floor((t % 1) * 24);
-    tc.textContent = '00:' + pad(Math.floor(t)) + ':' + pad(f);
-  });
-  if (reduce) { hv.removeAttribute('autoplay'); hv.pause(); }
-
-  /* reel: one video plays at a time, the one in view */
-  var vids = [].slice.call(document.querySelectorAll('video[data-reel]'));
-  if ('IntersectionObserver' in window && !reduce) {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        var v = e.target;
-        if (document.getElementById('player').open) { v.pause(); return; }
-        if (e.isIntersecting && e.intersectionRatio > 0.6) { var p = v.play(); if (p && p.catch) p.catch(function(){}); }
-        else { v.pause(); }
-      });
-    }, {threshold:[0,0.6,1]});
-    vids.forEach(function(v){ io.observe(v); });
-  } else {
-    vids.forEach(function(v){ v.controls = true; });
-  }
-  sndBtns.forEach(function(b){
-    var v = b.parentNode.querySelector('video');
-    b.addEventListener('click', function(){
-      var on = v.muted;
-      vids.forEach(function(o){ o.muted = true; o.parentNode.querySelector('.snd').setAttribute('aria-pressed','false'); });
-      if (on) { v.muted = false; b.setAttribute('aria-pressed','true'); }
-      try { var p = v.play(); if (p && p.catch) p.catch(function(){}); } catch(e){}
-    });
-  });
-
-  /* full ad player */
-  var dlg = document.getElementById('player'), pv = dlg.querySelector('video'), lastVid = null;
-  [].slice.call(document.querySelectorAll('.full')).forEach(function(b){
-    var v = b.parentNode.querySelector('video');
-    b.addEventListener('click', function(){
-      vids.forEach(function(o){ o.pause(); });
-      lastVid = v;
-      pv.src = v.getAttribute('data-full'); pv.poster = v.poster; pv.muted = false;
-      if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
-      var p = pv.play(); if (p && p.catch) p.catch(function(){});
-    });
-  });
-  function closePlayer(){ pv.pause(); pv.removeAttribute('src'); pv.load(); if (dlg.open) dlg.close(); }
-  dlg.querySelector('.x').addEventListener('click', closePlayer);
-  dlg.addEventListener('click', function(e){ if (e.target === dlg || e.target.classList.contains('box')) closePlayer(); });
-  dlg.addEventListener('close', function(){
-    pv.pause();
-    if (lastVid && !reduce) { var p = lastVid.play(); if (p && p.catch) p.catch(function(){}); }
-  });
-
-  /* carousel buttons and arrow keys */
-  var reel = document.getElementById('reel');
-  function step(dir){
-    var c = reel.querySelector('.card');
-    var w = c.getBoundingClientRect().width + 20;
-    reel.scrollBy({left: dir * w, behavior: reduce ? 'auto' : 'smooth'});
-  }
-  document.getElementById('prev').addEventListener('click', function(){step(-1);});
-  document.getElementById('next').addEventListener('click', function(){step(1);});
-  reel.addEventListener('keydown', function(e){
-    if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
-    if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
-  });
 
   /* optional photo: shows only if media/miguel.jpg exists */
   var me = document.getElementById('me');

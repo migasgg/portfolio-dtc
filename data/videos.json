@@ -1,0 +1,97 @@
+{
+  "_how_to_add": "Drop NN_Format_Niche_Brand.mp4 (+ -cut.mp4 optional) and NN_Format_Niche_Brand.jpg in /media, then add one item below. format must be one of the names in formatOrder. aspect: 9:16 or 16:9.",
+  "formatOrder": ["Drama", "AI Singing", "Pixar/3D", "Claymation", "AI UGC", "VSL", "Skeleton/Organ", "AI Podcast", "Talking Object", "Cinematic"],
+  "hookReel": { "file": "media/00_HookReel_AllFormats.mp4", "poster": "media/00_HookReel_AllFormats.jpg" },
+  "videos": [
+    {
+      "id": "01_Pixar3D_OralCare_Brightmoor",
+      "section": "spec",
+      "format": "Pixar/3D",
+      "niche": { "en": "Oral care", "pt": "Saúde bucal" },
+      "brand": "Brightmoor",
+      "title": { "en": "Why your teeth stay yellow", "pt": "Por que seus dentes continuam amarelos" },
+      "desc": {
+        "en": "Story-led 3D. A curiosity hook, one scene per line, and the product reveal at the turn.",
+        "pt": "3D com história. Gancho de curiosidade, uma cena por fala e o produto revelado na virada."
+      },
+      "file": "media/01_Pixar3D_OralCare_Brightmoor.mp4",
+      "cut": "media/01_Pixar3D_OralCare_Brightmoor-cut.mp4",
+      "poster": "media/01_Pixar3D_OralCare_Brightmoor.jpg",
+      "duration": "1:07",
+      "aspect": "9:16",
+      "featured": true
+    },
+    {
+      "id": "02_Claymation_Skincare_Lumivee",
+      "section": "spec",
+      "format": "Claymation",
+      "niche": { "en": "Skincare", "pt": "Skincare" },
+      "brand": "Lumivee",
+      "title": { "en": "The $180 jar vs the $29 serum", "pt": "O pote de $180 contra o sérum de $29" },
+      "desc": {
+        "en": "Two clay characters fight over price. Big keyword captions, fast scene changes, close on proof.",
+        "pt": "Dois personagens de massinha brigam pelo preço. Legendas grandes, cenas rápidas, fecha na prova."
+      },
+      "file": "media/02_Claymation_Skincare_Lumivee.mp4",
+      "cut": "media/02_Claymation_Skincare_Lumivee-cut.mp4",
+      "poster": "media/02_Claymation_Skincare_Lumivee.jpg",
+      "duration": "0:47",
+      "aspect": "9:16",
+      "featured": true
+    },
+    {
+      "id": "03_AIUGC_Sleep_Hush",
+      "section": "spec",
+      "format": "AI UGC",
+      "niche": { "en": "Sleep", "pt": "Sono" },
+      "brand": "Hush",
+      "title": { "en": "The night I finally slept", "pt": "A noite em que finalmente dormi" },
+      "desc": {
+        "en": "Testimonial that opens on the result, walks back through the problem, lands on the product.",
+        "pt": "Depoimento que abre no resultado, volta ao problema e chega ao produto."
+      },
+      "file": "media/03_AIUGC_Sleep_Hush.mp4",
+      "cut": "media/03_AIUGC_Sleep_Hush-cut.mp4",
+      "poster": "media/03_AIUGC_Sleep_Hush.jpg",
+      "duration": "0:33",
+      "aspect": "9:16",
+      "featured": false
+    },
+    {
+      "id": "04_AIUGC_WineGlasses_Tavola",
+      "section": "spec",
+      "format": "AI UGC",
+      "niche": { "en": "Wine glasses", "pt": "Taças de vinho" },
+      "brand": "Tavola",
+      "title": { "en": "Bet me a hundred", "pt": "Aposta cem comigo" },
+      "desc": {
+        "en": "UGC challenge. The bet is the hook, a numbered blind test holds attention, the reveal pays off.",
+        "pt": "Desafio UGC. A aposta é o gancho, um teste cego numerado prende e a revelação fecha."
+      },
+      "file": "media/04_AIUGC_WineGlasses_Tavola.mp4",
+      "cut": "media/04_AIUGC_WineGlasses_Tavola-cut.mp4",
+      "poster": "media/04_AIUGC_WineGlasses_Tavola.jpg",
+      "duration": "0:37",
+      "aspect": "9:16",
+      "featured": true
+    },
+    {
+      "id": "05_AIPodcast_HairCare_Kestrel",
+      "section": "spec",
+      "format": "AI Podcast",
+      "niche": { "en": "Hair care", "pt": "Cabelo" },
+      "brand": "Kestrel",
+      "title": { "en": "The podcast hack", "pt": "O truque do podcast" },
+      "desc": {
+        "en": "Podcast set with several speakers, cut tight to the line. Word-by-word captions, product in hand on the beat.",
+        "pt": "Cenário de podcast com vários falantes, corte rente à fala. Legenda palavra por palavra, produto na mão na batida."
+      },
+      "file": "media/05_AIPodcast_HairCare_Kestrel.mp4",
+      "cut": "media/05_AIPodcast_HairCare_Kestrel-cut.mp4",
+      "poster": "media/05_AIPodcast_HairCare_Kestrel.jpg",
+      "duration": "1:03",
+      "aspect": "9:16",
+      "featured": false
+    }
+  ]
+}
