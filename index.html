@@ -503,7 +503,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         '<span class="mono lbl">' + esc(v.format) + ' · ' + esc(v.niche[lang]) + ' · ' + esc(v.brand) + '</span>' +
         '<h3>' + esc(v.title[lang]) + '</h3>' +
         '<p>' + esc(v.desc[lang]) + '</p>' +
-        '<span class="mono spec">' + t('spec') + '</span>' +
+        '<span class="mono spec">' + (v.note ? esc(v.note[lang]) : t('spec')) + '</span>' +
         '</article>';
     }).join('');
     [].slice.call(reelEl.querySelectorAll('video')).forEach(function(v){

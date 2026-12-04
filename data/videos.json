@@ -1,15 +1,63 @@
 {
   "_how_to_add": "Drop NN_Format_Niche_Brand.mp4 (+ -cut.mp4 optional) and NN_Format_Niche_Brand.jpg in /media, then add one item below. format must be one of the names in formatOrder. aspect: 9:16 or 16:9.",
-  "formatOrder": ["Drama", "AI Singing", "Pixar/3D", "Claymation", "AI UGC", "VSL", "Skeleton/Organ", "AI Podcast", "Talking Object", "Cinematic"],
-  "hookReel": { "file": "media/00_HookReel_AllFormats.mp4", "poster": "media/00_HookReel_AllFormats.jpg" },
+  "formatOrder": [
+    "Drama",
+    "AI Singing",
+    "Pixar/3D",
+    "Claymation",
+    "AI UGC",
+    "VSL",
+    "Skeleton/Organ",
+    "AI Podcast",
+    "Talking Object",
+    "Cinematic"
+  ],
+  "hookReel": {
+    "file": "media/00_HookReel_AllFormats.mp4",
+    "poster": "media/00_HookReel_AllFormats.jpg"
+  },
   "videos": [
+    {
+      "id": "06_Drama_Skincare_Dewlin",
+      "section": "spec",
+      "format": "Drama",
+      "niche": {
+        "en": "Skincare",
+        "pt": "Skincare"
+      },
+      "brand": "Dewlin",
+      "title": {
+        "en": "He asked for a DNA test on his own wife",
+        "pt": "Ele pediu um teste de DNA da própria esposa"
+      },
+      "desc": {
+        "en": "Courtroom drama for women 55+. An absurd hook, proof that stacks up, the twist, and the serum revealed as the reason.",
+        "pt": "Drama de tribunal para mulheres 55+. Gancho absurdo, provas que se acumulam, a virada e o sérum revelado como o motivo."
+      },
+      "note": {
+        "en": "Modeled on a winning ad, fictional brand",
+        "pt": "Modelado de um anúncio vencedor, marca fictícia"
+      },
+      "file": "media/06_Drama_Skincare_Dewlin.mp4",
+      "cut": "media/06_Drama_Skincare_Dewlin-cut.mp4",
+      "poster": "media/06_Drama_Skincare_Dewlin.jpg",
+      "duration": "1:49",
+      "aspect": "9:16",
+      "featured": true
+    },
     {
       "id": "01_Pixar3D_OralCare_Brightmoor",
       "section": "spec",
       "format": "Pixar/3D",
-      "niche": { "en": "Oral care", "pt": "Saúde bucal" },
+      "niche": {
+        "en": "Oral care",
+        "pt": "Saúde bucal"
+      },
       "brand": "Brightmoor",
-      "title": { "en": "Why your teeth stay yellow", "pt": "Por que seus dentes continuam amarelos" },
+      "title": {
+        "en": "Why your teeth stay yellow",
+        "pt": "Por que seus dentes continuam amarelos"
+      },
       "desc": {
         "en": "Story-led 3D. A curiosity hook, one scene per line, and the product reveal at the turn.",
         "pt": "3D com história. Gancho de curiosidade, uma cena por fala e o produto revelado na virada."
@@ -25,9 +73,15 @@
       "id": "02_Claymation_Skincare_Lumivee",
       "section": "spec",
       "format": "Claymation",
-      "niche": { "en": "Skincare", "pt": "Skincare" },
+      "niche": {
+        "en": "Skincare",
+        "pt": "Skincare"
+      },
       "brand": "Lumivee",
-      "title": { "en": "The $180 jar vs the $29 serum", "pt": "O pote de $180 contra o sérum de $29" },
+      "title": {
+        "en": "The $180 jar vs the $29 serum",
+        "pt": "O pote de $180 contra o sérum de $29"
+      },
       "desc": {
         "en": "Two clay characters fight over price. Big keyword captions, fast scene changes, close on proof.",
         "pt": "Dois personagens de massinha brigam pelo preço. Legendas grandes, cenas rápidas, fecha na prova."
@@ -43,9 +97,15 @@
       "id": "03_AIUGC_Sleep_Hush",
       "section": "spec",
       "format": "AI UGC",
-      "niche": { "en": "Sleep", "pt": "Sono" },
+      "niche": {
+        "en": "Sleep",
+        "pt": "Sono"
+      },
       "brand": "Hush",
-      "title": { "en": "The night I finally slept", "pt": "A noite em que finalmente dormi" },
+      "title": {
+        "en": "The night I finally slept",
+        "pt": "A noite em que finalmente dormi"
+      },
       "desc": {
         "en": "Testimonial that opens on the result, walks back through the problem, lands on the product.",
         "pt": "Depoimento que abre no resultado, volta ao problema e chega ao produto."
@@ -61,9 +121,15 @@
       "id": "04_AIUGC_WineGlasses_Tavola",
       "section": "spec",
       "format": "AI UGC",
-      "niche": { "en": "Wine glasses", "pt": "Taças de vinho" },
+      "niche": {
+        "en": "Wine glasses",
+        "pt": "Taças de vinho"
+      },
       "brand": "Tavola",
-      "title": { "en": "Bet me a hundred", "pt": "Aposta cem comigo" },
+      "title": {
+        "en": "Bet me a hundred",
+        "pt": "Aposta cem comigo"
+      },
       "desc": {
         "en": "UGC challenge. The bet is the hook, a numbered blind test holds attention, the reveal pays off.",
         "pt": "Desafio UGC. A aposta é o gancho, um teste cego numerado prende e a revelação fecha."
@@ -79,9 +145,15 @@
       "id": "05_AIPodcast_HairCare_Kestrel",
       "section": "spec",
       "format": "AI Podcast",
-      "niche": { "en": "Hair care", "pt": "Cabelo" },
+      "niche": {
+        "en": "Hair care",
+        "pt": "Cabelo"
+      },
       "brand": "Kestrel",
-      "title": { "en": "The podcast hack", "pt": "O truque do podcast" },
+      "title": {
+        "en": "The podcast hack",
+        "pt": "O truque do podcast"
+      },
       "desc": {
         "en": "Podcast set with several speakers, cut tight to the line. Word-by-word captions, product in hand on the beat.",
         "pt": "Cenário de podcast com vários falantes, corte rente à fala. Legenda palavra por palavra, produto na mão na batida."
