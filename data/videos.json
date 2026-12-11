@@ -1,6 +1,7 @@
 {
   "_how_to_add": "Drop NN_Format_Niche_Brand.mp4 (+ -cut.mp4 optional) and NN_Format_Niche_Brand.jpg in /media, then add one item below. format must be one of the names in formatOrder. aspect: 9:16 or 16:9.",
   "formatOrder": [
+    "Pixar / Musical",
     "Drama",
     "AI Singing",
     "Pixar/3D",
@@ -17,6 +18,30 @@
     "poster": "media/00_HookReel_AllFormats.jpg"
   },
   "videos": [
+    {
+      "id": "07_PixarMusical_Hormone_Rosevanta",
+      "section": "spec",
+      "format": "Pixar / Musical",
+      "niche": {
+        "en": "Hormone health",
+        "pt": "Saúde hormonal"
+      },
+      "brand": "Rosevanta",
+      "title": {
+        "en": "She forgot the word umbrella",
+        "pt": "Ela esqueceu a palavra guarda-chuva"
+      },
+      "desc": {
+        "en": "Menopause told as a Pixar-style musical: symptoms become scenes (3 a.m., the checkout, the rain) and the umbrella closes the turnaround.",
+        "pt": "A menopausa contada como um musical Pixar: os sintomas viram cenas (3h da manhã, o caixa, a chuva) e o guarda-chuva fecha a transformação."
+      },
+      "file": "media/07_PixarMusical_Hormone_Rosevanta.mp4",
+      "cut": "media/07_PixarMusical_Hormone_Rosevanta-cut.mp4",
+      "poster": "media/07_PixarMusical_Hormone_Rosevanta.jpg",
+      "duration": "1:50",
+      "aspect": "9:16",
+      "featured": true
+    },
     {
       "id": "06_Drama_Skincare_Dewlin",
       "section": "spec",
